@@ -1,0 +1,163 @@
+.page {
+  min-height: 100vh;
+  padding: 32px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at 12% 14%, rgba(96, 64, 232, 0.08), transparent 34%),
+    radial-gradient(ellipse at 88% 86%, rgba(96, 64, 232, 0.06), transparent 32%),
+    #f7f6ff;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 440px;
+  padding: 40px;
+  border: 1px solid #e5e1f5;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgba(23, 26, 59, 0.1);
+}
+
+.brandMark {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #5145cd;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.eyebrow {
+  margin: 28px 0 8px;
+  color: #5145cd;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.title {
+  margin: 0;
+  color: #171a3b;
+  font-size: 28px;
+  letter-spacing: -0.7px;
+  line-height: 1.25;
+}
+
+.error {
+  margin: 0 0 18px;
+  color: #b42318;
+  font-size: 13px;
+}
+
+.demoNotice {
+  margin-bottom: 22px;
+  padding: 12px 14px;
+  border: 1px solid #e5e1f5;
+  border-radius: 10px;
+  background: #f7f6ff;
+  color: #6040e8;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.form {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.error + .form {
+  margin-top: 0;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label {
+  color: #171a3b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 13px;
+  border: 1px solid #e5e1f5;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #171a3b;
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.field input::placeholder {
+  color: #747895;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #6040e8;
+  box-shadow: 0 0 0 3px rgba(96, 64, 232, 0.12);
+}
+
+.submitButton {
+  min-height: 48px;
+  margin-top: 4px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 0;
+  border-radius: 9px;
+  background: #5145cd;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.submitButton:hover {
+  transform: translateY(-1px);
+  background: #6040e8;
+}
+
+.submitButton:focus-visible {
+  outline: 3px solid rgba(96, 64, 232, 0.3);
+  outline-offset: 3px;
+}
+
+.submitButton span {
+  font-size: 20px;
+}
+
+.footerText {
+  margin: 22px 0 0;
+  color: #747895;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .loginCard {
+    padding: 30px 24px;
+  }
+
+  .title {
+    font-size: 25px;
+  }
+}

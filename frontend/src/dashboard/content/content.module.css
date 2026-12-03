@@ -1,0 +1,95 @@
+.content {
+  grid-column: 2;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  padding: 32px 40px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.welcomeCard {
+  padding: 28px;
+  border: 1px solid #e5e1f5;
+  border-radius: 14px;
+  background:
+    radial-gradient(ellipse at 92% 10%, rgba(96, 64, 232, 0.08), transparent 40%),
+    #fff;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #5145cd;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.welcomeCard h2 {
+  margin: 0 0 8px;
+  color: #171a3b;
+  font-size: 22px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.welcomeCard p:last-child {
+  margin: 0;
+  color: #747895;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.infoCard {
+  margin-top: 18px;
+  padding: 18px;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  border: 1px solid #e5e1f5;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.infoIcon {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f7f6ff;
+  color: #5145cd;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.infoCard h2 {
+  margin: 2px 0 5px;
+  color: #171a3b;
+  font-size: 13px;
+}
+
+.infoCard p {
+  margin: 0;
+  color: #747895;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 720px) {
+  .content {
+    grid-column: 1;
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .content {
+    padding: 20px 16px;
+  }
+
+  .welcomeCard {
+    padding: 22px;
+  }
+}

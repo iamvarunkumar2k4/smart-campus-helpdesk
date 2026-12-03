@@ -1,0 +1,195 @@
+.page {
+  max-width: 1100px;
+}
+
+.heading {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.heading h2 {
+  margin: 0 0 6px;
+  color: #171a3b;
+  font-size: 19px;
+}
+
+.heading p {
+  margin: 0;
+  color: #747895;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.count {
+  flex: 0 0 auto;
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: #fff3e8;
+  color: #b75a11;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.complaintList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.complaintCard,
+.emptyState {
+  padding: 18px;
+  border: 1px solid #e5e1f5;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.complaintId {
+  color: #747895;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.cardHeader h3 {
+  margin: 5px 0 0;
+  color: #171a3b;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.status {
+  flex: 0 0 auto;
+  padding: 5px 8px;
+  border-radius: 20px;
+  background: #fff3e8;
+  color: #b75a11;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.summary {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  color: #747895;
+  font-size: 11px;
+}
+
+.details {
+  margin-top: 15px;
+  padding: 13px;
+  border-radius: 8px;
+  background: #f7f6ff;
+}
+
+.details h4 {
+  margin: 0 0 6px;
+  color: #171a3b;
+  font-size: 11px;
+}
+
+.details p {
+  margin: 0;
+  color: #747895;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.actions {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.actions button {
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.viewButton {
+  border-color: #e5e1f5;
+  background: #fff;
+  color: #171a3b;
+}
+
+.viewButton:hover {
+  background: #f7f6ff;
+}
+
+.rejectButton {
+  background: #fff;
+  color: #bd3e49;
+}
+
+.rejectButton:hover {
+  background: #fff3f3;
+}
+
+.acceptButton {
+  background: #5145cd;
+  color: #fff;
+}
+
+.acceptButton:hover {
+  background: #6040e8;
+}
+
+.actions button:focus-visible {
+  outline: 3px solid rgba(96, 64, 232, 0.25);
+  outline-offset: 2px;
+}
+
+.emptyState {
+  padding: 32px 20px;
+  text-align: center;
+}
+
+.emptyState h3 {
+  margin: 0 0 7px;
+  color: #171a3b;
+  font-size: 14px;
+}
+
+.emptyState p,
+.demoNote {
+  color: #747895;
+  font-size: 11px;
+}
+
+.emptyState p {
+  margin: 0;
+}
+
+.demoNote {
+  margin: 14px 0 0;
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+  .heading {
+    flex-direction: column;
+  }
+
+  .actions button {
+    flex: 1;
+    padding: 0 8px;
+  }
+}

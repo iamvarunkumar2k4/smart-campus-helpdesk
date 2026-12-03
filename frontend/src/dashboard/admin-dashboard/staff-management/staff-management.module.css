@@ -1,0 +1,204 @@
+.page {
+  max-width: 1000px;
+}
+
+.heading {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.heading h2 {
+  margin: 0 0 6px;
+  color: #171a3b;
+  font-size: 19px;
+}
+
+.heading p {
+  margin: 0;
+  color: #747895;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.count {
+  flex: 0 0 auto;
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: #f7f6ff;
+  color: #5145cd;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.memberForm {
+  margin-bottom: 28px;
+  padding: 20px;
+  border: 1px solid #e5e1f5;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.memberForm h3,
+.staffHeading h3 {
+  margin: 0;
+  color: #171a3b;
+  font-size: 14px;
+}
+
+.formGrid {
+  margin: 18px 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #171a3b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 11px;
+  border: 1px solid #e5e1f5;
+  border-radius: 7px;
+  background: #fff;
+  color: #171a3b;
+  font: inherit;
+  font-weight: 400;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #6040e8;
+  outline: 3px solid rgba(96, 64, 232, 0.12);
+}
+
+.submitButton {
+  min-height: 40px;
+  padding: 0 15px;
+  border: 0;
+  border-radius: 7px;
+  background: #5145cd;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.submitButton:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.staffHeading {
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.staffList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.staffCard {
+  min-width: 0;
+  padding: 15px 18px;
+  display: grid;
+  grid-template-columns: auto minmax(140px, 1fr) minmax(120px, 0.8fr) auto;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #e5e1f5;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f7f6ff;
+  color: #5145cd;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.staffInfo h3 {
+  margin: 0 0 4px;
+  color: #171a3b;
+  font-size: 12px;
+}
+
+.staffInfo p {
+  margin: 0;
+  color: #747895;
+  font-size: 10px;
+}
+
+.department {
+  color: #171a3b;
+  font-size: 11px;
+}
+
+.workload {
+  padding: 6px 9px;
+  border-radius: 20px;
+  background: #edf5ff;
+  color: #2764a5;
+  font-size: 10px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.demoNote {
+  margin: 14px 0 0;
+  color: #747895;
+  font-size: 11px;
+}
+
+.emptyState {
+  padding: 20px;
+  border: 1px solid #e5e1f5;
+  border-radius: 11px;
+  background: #fff;
+  color: #747895;
+  font-size: 12px;
+}
+
+@media (max-width: 640px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .staffCard {
+    grid-template-columns: auto 1fr;
+  }
+
+  .department,
+  .workload {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading {
+    flex-direction: column;
+  }
+}

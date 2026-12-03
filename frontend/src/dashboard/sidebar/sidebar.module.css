@@ -1,0 +1,176 @@
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 248px;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  padding: 26px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #e5e1f5;
+  background: #211b55;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 8px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.sectionLabel {
+  margin: 40px 10px 12px;
+  color: #f7f6ff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.navLink {
+  min-height: 42px;
+  padding: 0 11px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border-radius: 8px;
+  color: #f7f6ff;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.navLink:hover {
+  background: #6040e8;
+  color: #fff;
+}
+
+.active,
+.active:hover {
+  background: #6040e8;
+  color: #fff;
+  font-weight: 600;
+}
+
+.sidebarFooter {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #e5e1f5;
+}
+
+.roleBadge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 4px;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #6040e8;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.roleBadge strong,
+.roleBadge small {
+  display: block;
+}
+
+.roleBadge strong {
+  color: #fff;
+  font-size: 12px;
+}
+
+.roleBadge small {
+  margin-top: 3px;
+  color: #f7f6ff;
+  font-size: 10px;
+}
+
+.signOut {
+  display: inline-flex;
+  margin: 16px 4px 0;
+  color: #f7f6ff;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.signOut:hover {
+  color: #fff;
+}
+
+.navLink:focus-visible,
+.signOut:focus-visible {
+  outline: 3px solid rgba(96, 64, 232, 0.25);
+  outline-offset: 2px;
+}
+
+@media (max-width: 720px) {
+  .sidebar {
+    position: relative;
+    inset: auto;
+    width: auto;
+    height: auto;
+    max-height: 45vh;
+    min-height: auto;
+    padding: 14px 18px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 14px;
+    border-right: 0;
+    border-bottom: 1px solid #e5e1f5;
+    overflow-y: auto;
+  }
+
+  .sectionLabel {
+    display: none;
+  }
+
+  .navigation {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .navLink {
+    min-height: 38px;
+  }
+
+  .sidebarFooter {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .roleBadge {
+    display: none;
+  }
+
+  .signOut {
+    margin: 0;
+  }
+}

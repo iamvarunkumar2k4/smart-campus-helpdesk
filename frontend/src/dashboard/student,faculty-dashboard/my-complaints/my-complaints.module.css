@@ -1,0 +1,127 @@
+.page {
+  max-width: 900px;
+}
+
+.heading {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.heading h2 {
+  margin: 0 0 6px;
+  color: #171a3b;
+  font-size: 19px;
+}
+
+.heading p {
+  margin: 0;
+  color: #747895;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.count {
+  flex: 0 0 auto;
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: #f7f6ff;
+  color: #5145cd;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.emptyState {
+  min-height: 250px;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed #e5e1f5;
+  border-radius: 12px;
+  background: #fff;
+  text-align: center;
+}
+
+.emptyIcon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 14px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #f7f6ff;
+  color: #5145cd;
+  font-size: 24px;
+}
+
+.emptyState h3 {
+  margin: 0 0 7px;
+  color: #171a3b;
+  font-size: 14px;
+}
+
+.emptyState p {
+  max-width: 380px;
+  margin: 0;
+  color: #747895;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.complaintList {
+  display: grid;
+  gap: 12px;
+}
+
+.complaintCard {
+  padding: 18px;
+  border: 1px solid #e5e1f5;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.complaintHeader,
+.complaintMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.complaintHeader h3 {
+  margin: 0;
+  color: #171a3b;
+  font-size: 14px;
+}
+
+.complaintCard p {
+  margin: 12px 0;
+  color: #747895;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.complaintMeta {
+  color: #747895;
+  font-size: 11px;
+}
+
+.status {
+  flex: 0 0 auto;
+  padding: 5px 8px;
+  border-radius: 20px;
+  background: #f7f6ff;
+  color: #5145cd;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .heading {
+    flex-direction: column;
+  }
+}

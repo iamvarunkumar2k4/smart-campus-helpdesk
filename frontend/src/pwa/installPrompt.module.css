@@ -1,0 +1,33 @@
+.installButton {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 20;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #5145cd;
+  box-shadow: 0 8px 24px rgba(23, 26, 59, 0.2);
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.installButton:hover {
+  background: #6040e8;
+}
+
+.installButton:focus-visible {
+  outline: 3px solid rgba(96, 64, 232, 0.3);
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .installButton {
+    right: 16px;
+    bottom: 16px;
+  }
+}

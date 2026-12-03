@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Smart Campus Helpdesk",
+  "short_name": "Campus Helpdesk",
+  "description": "Submit and manage campus helpdesk issues.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f8fc",
+  "theme_color": "#5145cd",
+  "icons": [
+    {
+      "src": "/pwa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
