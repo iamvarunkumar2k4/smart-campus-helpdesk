@@ -16,6 +16,7 @@ async function start() {
         throw new Error('JWT_SECRET must contain at least 32 bytes of cryptographically random data');
     }
     await mongoose.connect(mongoUri);
+    console.log(`Connected to MongoDB database: ${mongoose.connection.name}`);
     const server = http.createServer(app);
     const io = new Server(server, {
         cors: { origin: allowedOrigins }

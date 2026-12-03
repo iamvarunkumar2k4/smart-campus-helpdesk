@@ -7,17 +7,13 @@ function AllComplaints() {
   const [search, setSearch] = useState('')
   const [statusFilter, setStatusFilter] = useState('')
   const [categoryFilter, setCategoryFilter] = useState('')
-  const [dateFrom, setDateFrom] = useState('')
-  const [dateTo, setDateTo] = useState('')
 
   const categories = [...new Set(complaints.map((complaint) => complaint.category).filter(Boolean))]
   const filteredComplaints = complaints.filter((complaint) => {
     return (
       (!search || complaint.subject.toLowerCase().includes(search.toLowerCase())) &&
       (!statusFilter || complaint.status === statusFilter) &&
-      (!categoryFilter || complaint.category === categoryFilter) &&
-      (!dateFrom || complaint.submittedAt >= dateFrom) &&
-      (!dateTo || complaint.submittedAt <= dateTo)
+      (!categoryFilter || complaint.category === categoryFilter)
     )
   })
   const counts = {
@@ -74,14 +70,6 @@ function AllComplaints() {
             <option value="">All categories</option>
             {categories.map((category) => <option key={category} value={category}>{category}</option>)}
           </select>
-        </label>
-        <label className={style.filterField}>
-          From
-          <input onChange={(event) => setDateFrom(event.target.value)} type="date" value={dateFrom} />
-        </label>
-        <label className={style.filterField}>
-          To
-          <input onChange={(event) => setDateTo(event.target.value)} type="date" value={dateTo} />
         </label>
       </div>
 
